@@ -1,0 +1,241 @@
+.sidebar {
+
+  width:260px;
+
+  height:100vh;
+
+  background:#17171A;
+
+  border-right:1px solid rgba(255,255,255,.08);
+
+  padding:24px;
+
+  position:fixed;
+
+  left:0;
+  top:0;
+
+}
+
+
+.sidebar-logo{
+
+  font-size:28px;
+
+  font-weight:700;
+
+  letter-spacing:3px;
+
+  color:#BE123C;
+
+  margin-bottom:40px;
+
+}
+
+
+
+.sidebar-link{
+
+  display:flex;
+
+  align-items:center;
+
+  padding:12px 16px;
+
+  margin-bottom:8px;
+
+  border-radius:12px;
+
+  color:#94A3B8;
+
+  transition:.2s;
+
+  font-size:15px;
+
+}
+
+
+
+.sidebar-link:hover{
+
+  background:#202024;
+
+  color:#F8FAFC;
+
+}
+
+
+
+.sidebar-link.active{
+
+  background:#BE123C;
+
+  color:white;
+
+}
+
+/* ===========================
+   Dashboard Layout
+=========================== */
+
+
+.dashboard-layout{
+
+  min-height:100vh;
+
+  background:#08090A;
+
+}
+
+
+
+.main-content{
+
+  margin-left:260px;
+
+  min-height:100vh;
+
+  display:flex;
+
+  flex-direction:column;
+
+}
+
+
+
+.main-content main{
+
+  padding:30px;
+
+  flex:1;
+
+}
+
+.dashboard-layout{
+
+display:flex;
+min-height:100vh;
+background:#0f0f11;
+
+}
+
+
+.sidebar{
+
+width:260px;
+background:#141416;
+border-right:1px solid #27272a;
+padding:24px 16px;
+color:white;
+
+}
+
+
+.sidebar-logo{
+
+font-size:24px;
+font-weight:700;
+letter-spacing:2px;
+margin-bottom:40px;
+
+}
+
+
+.sidebar-logo span{
+
+color:#BE123C;
+
+}
+
+
+
+.sidebar-section{
+
+font-size:11px;
+color:#71717a;
+margin-bottom:15px;
+}
+
+
+
+.sidebar-link{
+
+display:flex;
+align-items:center;
+gap:14px;
+
+padding:12px 14px;
+
+color:#94a3b8;
+
+border-radius:10px;
+
+text-decoration:none;
+
+margin-bottom:6px;
+
+transition:.2s;
+
+}
+
+
+.sidebar-link:hover{
+
+background:#202024;
+color:white;
+
+}
+
+
+.sidebar-link.active{
+
+background:#BE123C;
+color:white;
+
+}
+
+
+.main-content{
+
+flex:1;
+
+}
+
+
+main{
+
+padding:24px;
+
+}
+
+
+.navbar{
+
+height:70px;
+
+border-bottom:1px solid #27272a;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:0 30px;
+
+color:white;
+
+background:#141416;
+
+}
+
+
+.user-box{
+
+background:#202024;
+
+padding:8px 16px;
+
+border-radius:8px;
+
+}
