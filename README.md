@@ -1,4 +1,4 @@
-# Nexus — management system
+# Nexus — management system for a small business
 
 Desktop app for running a small business: clients, projects, invoices, payments, expenses, bookings, equipment and reports.
 
@@ -14,8 +14,22 @@ Desktop app for running a small business: clients, projects, invoices, payments,
 
 - `database/` — PostgreSQL schema as numbered SQL files: extensions, enums, tables, indexes, views, functions, seed data
 - `desktop/electron/` — Electron main and preload
-- `desktop/src/` — Vite + React app: email/password login, protected route, layout shells, Nhost and Apollo providers, a placeholder dashboard
+- `desktop/src/` — Vite and React app: email/password login, protected route, layout shells, Nhost and Apollo providers, a placeholder dashboard
 - `desktop/src/graphql/` — client queries and mutations
+
+## Database schema
+
+15 tables, plus views and functions:
+
+| Area | Tables |
+|---|---|
+| People | `organizations`, `companies`, `contacts`, `clients` |
+| Work | `projects`, `project_members`, `bookings`, `studio_rooms` |
+| Money | `invoices`, `invoice_items`, `payments`, `expenses` |
+| Resources | `equipment`, `equipment_categories` |
+| Platform | `profiles`, `settings`, `settings_logs` |
+
+Enums for statuses, indexes, row-level rules and reporting views are in the numbered files under `database/`.
 
 ## What is missing
 
@@ -26,7 +40,7 @@ Desktop app for running a small business: clients, projects, invoices, payments,
 
 ## Run
 
-```
+```bash
 cd desktop
 npm install
 npm run dev        # Vite dev server
